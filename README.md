@@ -1,11 +1,42 @@
 
-# Hi, I'm Derartu Dagne 👋
+<h3>Hi, I'm Derartu Dagne 👋</h3>
 
-### Researcher & AI Engineer | Large Language Models | Reinforcement Learning
+#### Researcher & AI Engineer | Large Language Models | Reinforcement Learning
 
 I am an AI researcher and engineer interested in developing, optimizing, and evaluating intelligent systems. My work focuses on Large Language Models (LLMs), fine-tuning, reinforcement learning, and cooperative multi-agent systems.
 
 I explore both theoretical approaches and practical implementations to improve model capabilities, reasoning, alignment, reliability, and collaboration.
+
+
+<h3>Tools and Frameworks</h3>
+<p align="left">
+  <!-- Programming -->
+  <img src="https://skillicons.dev/icons?i=python,r,java,mysql" height="48" alt="Python, R, Java, MySQL"/>
+
+  <!-- Data Science and Machine Learning -->
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="45" alt="NumPy"/>
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="45" alt="Pandas"/>
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="45" alt="Scikit-learn"/>
+  <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" height="45" alt="PyTorch"/>
+  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="45" alt="TensorFlow"/>
+
+  <!-- LLM and Agent Frameworks -->
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="45" alt="Hugging Face"/>
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="45" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" height="28" alt="LangGraph"/>
+
+<!-- Vector Databases and Knowledge Graphs -->
+  <img src="https://img.shields.io/badge/ChromaDB-5B47FB?style=flat-square" height="28" alt="ChromaDB"/>
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="45" alt="MongoDB Atlas Vector Search"/>
+  <img src="https://cdn.simpleicons.org/neo4j/008CC1" height="45" alt="Neo4j Knowledge Graph"/>
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="45" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" height="28" alt="LangGraph"/>
+  <!-- Development Tools -->
+  <img src="https://cdn.simpleicons.org/git/F05032" height="45" alt="Git"/>
+  <img src="https://cdn.simpleicons.org/github/181717" height="45" alt="GitHub"/>
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="45" alt="Docker"/>
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" height="45" alt="Jupyter"/>
+</p>
 
 ## 🔬 Research Interests
 
@@ -18,47 +49,10 @@ I explore both theoretical approaches and practical implementations to improve m
 - **Trustworthy AI:** Model Evaluation, Safety, Reliability, and Multilingual AI.
 
 ## 🛠️ Technical Skills
-
-**Programming**
 - Python, R, SQL, Java
-
-**Deep Learning & LLM Frameworks**
 - PyTorch, Hugging Face Transformers
-- TRL, PEFT, Accelerate
-
-**LLM Training & Optimization**
-- Supervised Fine-Tuning (SFT)
-- LoRA, QLoRA, and PEFT
-- RLHF, DPO, PPO, and GRPO
-- Prompt Engineering and Optimization
-- Quantization and Model Evaluation
-
-**RAG & Agent Frameworks**
 - LangChain, LangGraph
 - ChromaDB, Neo4j
-- Retrieval-Augmented Generation (RAG)
-- GraphRAG and Multi-Agent Architectures
-
-**Research & Evaluation**
-- NLP and Multilingual AI
-- LLM Benchmarking and Evaluation
-- Model Alignment and Safety
-- Experimental Design and Statistical Analysis
-
-## 🚀 Current Research & Projects
-
-- Exploring reinforcement learning techniques for LLM optimization.
-- Investigating cooperative multi-agent reinforcement learning.
-- Developing multilingual conversational AI for low-resource languages.
-- Building knowledge-grounded AI systems using RAG and GraphRAG.
-- Evaluating the reliability and safety of LLM-generated responses.
-
-## 🌍 Research Domains
-
-- Artificial Intelligence
-- Agriculture and Animal Healthcare
-- Multilingual Natural Language Processing
-- Trustworthy and Cooperative AI
 
 ## 🤝 Collaboration
 
